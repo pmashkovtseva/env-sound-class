@@ -1,0 +1,7 @@
+torch
+torchaudio
+librosa
+numpy==2.3
+pandas
+scikit-learn
+matplotlib
